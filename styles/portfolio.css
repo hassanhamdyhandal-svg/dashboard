@@ -1,0 +1,87 @@
+/* Portfolio layout: allow the original card design to grow with new projects. */
+.container {
+  min-width: 0;
+  align-items: flex-start;
+  padding: var(--default-padding);
+}
+
+.main {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: none;
+  grid-auto-rows: minmax(16rem, auto);
+  width: min(116rem, 100%);
+  height: auto;
+}
+
+.personal {
+  grid-row: span 2;
+  min-width: 0;
+}
+
+.section {
+  min-width: 0;
+}
+
+.project__type {
+  margin-top: 0.6rem;
+  line-height: 1.4;
+  color: var(--color-pale-blue);
+}
+
+.project__extra {
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.project__name,
+.link__username {
+  overflow-wrap: anywhere;
+}
+
+.link {
+  gap: 0.8rem;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+
+.link__icon {
+  flex-shrink: 0;
+}
+
+.project__link:hover,
+.project__extra:hover,
+.link:hover {
+  color: var(--color-pale-blue);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-pale-blue);
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+  }
+
+  .personal {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    border-radius: var(--default-radius);
+  }
+
+  .section {
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .personal__contact {
+    gap: 1.2rem;
+  }
+}
