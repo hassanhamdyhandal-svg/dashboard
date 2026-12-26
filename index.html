@@ -3,61 +3,182 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hassan Handal</title>
+    <meta name="description" content="Hassan Handal — data analytics and business intelligence portfolio featuring Power BI and SQL retail analytics projects, Microsoft certification, and software development." />
+    <title>Hassan Handal | Data Analytics Portfolio</title>
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/portfolio.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div class="container">
-      <div class="main">
-        <div class="personal">
-          <div class="personal__inf">
-            <img
-              src="./images/personal-pic.jpg"
-              alt="Hassan's image"
-              class="personal__pic"
-            />
-            <h1 class="personal__name">Hassan Handal</h1>
+      <main class="main" id="top">
+        <header class="portfolio-hero">
+          <div class="hero-profile">
+            <img src="./images/personal-pic.jpg" alt="Hassan Handal" class="hero-photo" width="96" height="96" />
+            <div class="hero-identity">
+              <h1>Hassan Handal</h1>
+              <p class="hero-role">Data Analytics &amp; Business Intelligence</p>
+              <div class="hero-social">
+                <a href="https://www.linkedin.com/in/hassan-handal/" target="_blank" rel="noopener noreferrer"><img src="./images/linkedin.png" alt="" />LinkedIn</a>
+                <a href="https://github.com/hassanhamdyhandal-svg" target="_blank" rel="noopener noreferrer"><img src="./images/github.png" alt="" />GitHub</a>
+                <a href="https://www.facebook.com/profile.php?id=100088743982905" target="_blank" rel="noopener noreferrer"><img src="./images/facebook.png" alt="" />Facebook</a>
+              </div>
+            </div>
+            <nav class="hero-nav" aria-label="Portfolio sections">
+              <a class="nav-primary" href="#data-analysis">Data Analysis</a>
+              <a href="#certification">Certification</a>
+              <a href="#programming">Programming</a>
+            </nav>
           </div>
-          <div class="personal__contact">
-            <div class="linkedin">
-              <a href="https://www.linkedin.com/in/hassan-handal/" target="_blank" rel="noopener noreferrer" class="link"
-                ><img
-                  src="./images/linkedin.png"
-                  alt="linkedin icon"
-                  class="link__icon"
-                />
-                <p class="link__username">hassan-handal</p></a
-              >
+          <div class="hero-content">
+            <div class="hero-description">
+              <h2>From data to business decisions.</h2>
+              <p>Pharmacist and pharmacy manager with practical experience in retail performance reporting, KPI analysis and sales forecasting, combining business understanding with data analytics and software development.</p>
+              <ul class="skill-tags" aria-label="Core analytics skills">
+                <li>Power BI</li><li>SQL</li><li>DAX</li><li>Power Query</li><li>Advanced Excel</li><li>Python</li>
+              </ul>
             </div>
-            <div class="github">
-              <a href="https://github.com/hassanhamdyhandal-svg" target="_blank" rel="noopener noreferrer" class="link"
-                ><img
-                  src="./images/github.png"
-                  alt="github icon"
-                  class="link__icon"
-                />
-                <p class="link__username">hassanhamdyhandal-svg</p>
-              </a>
-            </div>
-            <div class="facebook">
-              <a href="https://www.facebook.com/profile.php?id=100088743982905" target="_blank" rel="noopener noreferrer" class="link"
-                ><img
-                  src="./images/facebook.png"
-                  alt="facebook icon"
-                  class="link__icon"
-                />
-                <p class="link__username">Hassan Handal</p>
-              </a>
-            </div>
+            <article class="credential" id="certification">
+              <div class="credential-heading">
+                <div class="credential-icon" aria-hidden="true">PL-300</div>
+                <div class="credential-issuer">Microsoft Certified</div>
+              </div>
+              <h2>Power BI Data Analyst Associate</h2>
+              <div class="credential-dates">
+                <div><span>Earned</span><time datetime="2026-11-14">Nov 14, 2026</time></div>
+                <div><span>Expires</span><time datetime="2027-11-15">Nov 15, 2027</time></div>
+              </div>
+            </article>
           </div>
-        </div>
+        </header>
+
+        <section class="portfolio-section" id="data-analysis" aria-labelledby="data-heading">
+          <div class="section-heading">
+            <h2 id="data-heading">Data Analysis</h2>
+            <p>Featured analytics projects using sample retail datasets.</p>
+          </div>
+
+          <div class="analytics-grid">
+            <article class="case-card adventure-case" aria-labelledby="adventure-title">
+              <div class="case-intro">
+                <p class="case-category">Power BI &amp; Business Intelligence</p>
+                <h3 id="adventure-title">AdventureWorks — Sales Analytics</h3>
+                <p>End-to-end BI report monitoring revenue, profitability, orders, returns, customer performance and product-level pricing scenarios.</p>
+              </div>
+              <div class="case-metrics" aria-label="AdventureWorks report snapshot">
+                <div><strong>$24.9M</strong><span>Revenue</span></div>
+                <div><strong>$10.5M</strong><span>Profit</span></div>
+                <div><strong>25.2K</strong><span>Orders</span></div>
+                <div><strong>2.2%</strong><span>Return rate</span></div>
+              </div>
+              <figure class="featured-preview">
+                <a href="./images/analytics/executive-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size AdventureWorks executive dashboard">
+                  <img src="./images/analytics/executive-dashboard.png" width="1426" height="1102" alt="Original AdventureWorks executive Power BI report with revenue, profit, orders, returns and product performance." />
+                </a>
+                <figcaption>Executive Dashboard <span>Click to enlarge the original report export</span></figcaption>
+              </figure>
+              <div class="case-footer">
+                <ul class="skill-tags" aria-label="AdventureWorks technical skills">
+                  <li>Power BI</li><li>DAX</li><li>Data Modeling</li><li>What-if Parameters</li><li>Field Parameters</li>
+                </ul>
+                <a class="case-link" href="#adventureworks-gallery">Explore report views &amp; data model ↓</a>
+              </div>
+            </article>
+
+            <article class="case-card contoso-case" aria-labelledby="contoso-title">
+              <div class="case-intro">
+                <p class="case-category">PostgreSQL &amp; Advanced SQL</p>
+                <h3 id="contoso-title">Contoso — Retail Analytics</h3>
+                <p>SQL analysis of sales, products, customers, channels and purchasing behavior using the Contoso retail dataset.</p>
+              </div>
+              <h4 class="case-subheading">Business analysis modules</h4>
+              <ul class="module-list">
+                <li><strong>Sales performance</strong><span>Revenue, profit, growth and target achievement.</span></li>
+                <li><strong>Product analytics</strong><span>Profitability, portfolio classification and slow-moving products.</span></li>
+                <li><strong>Customer &amp; channel analytics</strong><span>RFM, customer value and online vs. in-store performance.</span></li>
+                <li><strong>Advanced analytics</strong><span>Running revenue and cohort analysis.</span></li>
+                <li><strong>Market basket analysis</strong><span>Frequently co-purchased products.</span></li>
+              </ul>
+              <div class="case-footer">
+                <ul class="skill-tags" aria-label="Contoso technical skills">
+                  <li>PostgreSQL</li><li>CTEs</li><li>Window Functions</li><li>Self Joins</li><li>RFM</li><li>Cohorts</li>
+                </ul>
+                <a class="case-button" href="https://github.com/HassanHandal/contoso_database" target="_blank" rel="noopener noreferrer">View SQL repository</a>
+                <a class="case-link" href="https://www.linkedin.com/posts/hassan-handal_github-hassanhandalcontosodatabase-activity-7461694356337426433-gWyD" target="_blank" rel="noopener noreferrer">Project announcement on LinkedIn</a>
+              </div>
+            </article>
+          </div>
+
+          <article class="case-card report-gallery" id="adventureworks-gallery" aria-labelledby="gallery-heading">
+            <div class="section-heading compact">
+              <h3 id="gallery-heading">AdventureWorks · Report Gallery</h3>
+              <p>Original static report exports. Select any image to view it at full size.</p>
+            </div>
+            <div class="report-grid">
+            <figure class="report-preview">
+              <a href="./images/analytics/product-detail.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Product Detail">
+                <img src="./images/analytics/product-detail.png" alt="Product Detail — original AdventureWorks Power BI report view" loading="lazy" />
+              </a>
+              <figcaption><strong>Product Detail</strong><span>Product targets, what-if price adjustments and returns.</span></figcaption>
+            </figure>
+            <figure class="report-preview">
+              <a href="./images/analytics/customer-detail.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Customer Detail">
+                <img src="./images/analytics/customer-detail.png" alt="Customer Detail — original AdventureWorks Power BI report view" loading="lazy" />
+              </a>
+              <figcaption><strong>Customer Detail</strong><span>Revenue per customer, segmentation by income and occupation.</span></figcaption>
+            </figure>
+            <figure class="report-preview">
+              <a href="./images/analytics/tooltip.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Report Tooltip">
+                <img src="./images/analytics/tooltip.png" alt="Report Tooltip — original AdventureWorks Power BI report view" loading="lazy" />
+              </a>
+              <figcaption><strong>Report Tooltip</strong><span>Context-sensitive KPIs and weekly orders.</span></figcaption>
+            </figure>
+            <figure class="report-preview">
+              <a href="./images/analytics/decomposition-tree.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Decomposition Tree">
+                <img src="./images/analytics/decomposition-tree.png" alt="Decomposition Tree — original AdventureWorks Power BI report view" loading="lazy" />
+              </a>
+              <figcaption><strong>Decomposition Tree</strong><span>Order breakdown across categories, subcategories and products.</span></figcaption>
+            </figure>
+            <figure class="report-preview">
+              <a href="./images/analytics/key-influencers.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Key Influencers">
+                <img src="./images/analytics/key-influencers.png" alt="Key Influencers — original AdventureWorks Power BI report view" loading="lazy" />
+              </a>
+              <figcaption><strong>Key Influencers</strong><span>Customer-segment analysis using Power BI's AI visual.</span></figcaption>
+            </figure>
+            </div>
+            <h4 class="case-subheading model-heading">Semantic Model &amp; Technical Architecture</h4>
+            <p class="model-description">Two fact tables (Sales and Returns) with shared dimensions, a product hierarchy, dedicated DAX measures, and disconnected parameter tables for dynamic report selection and pricing scenarios.</p>
+            <div class="model-grid report-grid">
+            <figure class="report-preview">
+              <a href="./images/analytics/data-model-view-1.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Data-model relationships">
+                <img src="./images/analytics/data-model-view-1.png" alt="Data-model relationships — original AdventureWorks Power BI report view" loading="lazy" />
+              </a>
+              <figcaption><strong>Data-model relationships</strong><span>Sales and returns facts with calendar, territory, customer and product dimensions.</span></figcaption>
+            </figure>
+            <figure class="report-preview">
+              <a href="./images/analytics/data-model-view-2.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Measures & scenario parameters">
+                <img src="./images/analytics/data-model-view-2.png" alt="Measures & scenario parameters — original AdventureWorks Power BI report view" loading="lazy" />
+              </a>
+              <figcaption><strong>Measures & scenario parameters</strong><span>Measures table, rolling calendar and price adjustment parameter.</span></figcaption>
+            </figure>
+            <figure class="report-preview">
+              <a href="./images/analytics/data-model-view-3.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Dynamic field parameters">
+                <img src="./images/analytics/data-model-view-3.png" alt="Dynamic field parameters — original AdventureWorks Power BI report view" loading="lazy" />
+              </a>
+              <figcaption><strong>Dynamic field parameters</strong><span>Product and customer metric selection tables.</span></figcaption>
+            </figure>
+            </div>
+          </article>
+        </section>
+
+        <section class="portfolio-section" id="programming" aria-labelledby="programming-heading">
+          <div class="section-heading">
+            <h2 id="programming-heading">Programming &amp; Software Development</h2>
+            <p>Web applications, browser extensions and Python projects.</p>
+          </div>
+          <div class="programming-grid">
         <div class="quran__tab section">
           <a
             href="https://chromewebstore.google.com/detail/quran-tab/afaihcdgkjebgabomemccdneglknjkdd"
@@ -414,7 +535,14 @@
             <li class="lang__list">Sass</li>
           </ul>
         </div>
-      </div>
+          </div>
+        </section>
+
+        <footer class="portfolio-footer">
+          <p>Hassan Handal · Data Analytics &amp; Development</p>
+          <a href="#top">Back to top ↑</a>
+        </footer>
+      </main>
     </div>
   </body>
 </html>
